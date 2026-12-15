@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/med-market-sim/patients.schema.json",
+  "title": "med-market-sim patients_250",
+  "description": "Baza 250 syntetycznych, w 100% unikalnych pacjentów (med-market-sim v3.0.0).",
+  "type": "array",
+  "minItems": 250,
+  "maxItems": 250,
+  "items": {
+    "type": "object",
+    "required": [
+      "id", "name", "age", "cohort", "location", "family_status", "occupation",
+      "wealth_tier", "payment_method", "condition", "condition_class",
+      "is_fictional_condition", "urgency_score", "expected_annual_visits",
+      "moral_values", "medical_worldview", "health_vision", "market_relation",
+      "metrics", "internal_monologue", "dna_hash"
+    ],
+    "properties": {
+      "id": {"type": "string", "pattern": "^P[0-9]{3}$"},
+      "name": {"type": "string", "minLength": 3},
+      "age": {"type": "integer", "minimum": 18, "maximum": 84},
+      "cohort": {
+        "type": "string",
+        "enum": ["Gen Z (18-25)", "Młodzi dorośli (26-35)", "30-45 lat", "46-59 lat", "Przedemerytalni (60-64)", "Seniorzy (65-84)"]
+      },
+      "location": {
+        "type": "string",
+        "enum": ["Metropolia", "Miasto średnie", "Małe miasteczko", "Wieś", "Przedmieścia premium"]
+      },
+      "family_status": {"type": "string"},
+      "occupation": {"type": "string"},
+      "wealth_tier": {
+        "type": "string",
+        "enum": ["Przetrwanie", "Oszczędny", "Średnia niższa", "Średnia wyższa", "Zamożny", "UHNW"]
+      },
+      "payment_method": {"type": "string"},
+      "condition": {"type": "string"},
+      "condition_class": {"type": "string", "enum": ["A", "B", "C", "D", "E"]},
+      "is_fictional_condition": {"type": "boolean"},
+      "urgency_score": {"type": "integer", "minimum": 5, "maximum": 100},
+      "expected_annual_visits": {"type": "number", "minimum": 0.5, "maximum": 10},
+      "moral_values": {
+        "type": "string",
+        "enum": ["Egalitarysta", "Wolnorynkowiec", "Rodzinny Altruista", "Eko-Purysta", "Cyniczny Pragmatyk", "Tradycjonalista"]
+      },
+      "medical_worldview": {
+        "type": "string",
+        "enum": ["Twardy EBM", "Holistyczny", "Techno-Entuzjasta", "Sceptyk", "Statusowy"]
+      },
+      "health_vision": {
+        "type": "string",
+        "enum": ["Napraw i zapomnij", "Inwestor w długowieczność", "Anxious Checker", "Odkładacz do ostatniej chwili", "Analityk Excelowy", "Impulsywny / Emocjonalny"]
+      },
+      "market_relation": {
+        "type": "string",
+        "enum": [
+          "Lojalny pacjent kliniki", "Niezadowolony pacjent kliniki", "Pacjent konkurencji Premium",
+          "Pacjent konkurencji Budżetowej", "Wyłącznie NFZ", "Świeży pacjent z rynku"
+        ]
+      },
+      "metrics": {
+        "type": "object",
+        "required": [
+          "price_sensitivity", "veblen_effect", "switching_friction",
+          "competitor_pull_threshold_pct", "moral_outrage_risk", "max_wtp_pln", "wom_multiplier"
+        ],
+        "properties": {
+          "price_sensitivity": {"type": "integer", "minimum": 4, "maximum": 98},
+          "veblen_effect": {"type": "integer", "minimum": 1, "maximum": 98},
+          "switching_friction": {"type": "integer", "minimum": 8, "maximum": 96},
+          "competitor_pull_threshold_pct": {"type": "integer", "minimum": 5, "maximum": 60},
+          "moral_outrage_risk": {"type": "integer", "minimum": 5, "maximum": 98},
+          "max_wtp_pln": {"type": "integer", "minimum": 100, "maximum": 8000},
+          "wom_multiplier": {"type": "integer", "minimum": 15, "maximum": 98}
+        },
+        "additionalProperties": false
+      },
+      "internal_monologue": {"type": "string", "minLength": 20},
+      "dna_hash": {"type": "string", "pattern": "^[0-9a-f]{16}$"}
+    },
+    "additionalProperties": false
+  }
+}

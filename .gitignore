@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+
+# OS / edytory
+.DS_Store
+.idea/
+.vscode/
+
+# Dane wyliczone lokalnie (kalibracja pod konkretną klinikę) i raporty użytkownika
+data/calibration_profile.json
+reports/*
+!reports/.gitkeep
+!reports/demo_executive_dashboard.html
+
+# Sekrety
+.env
+*.pem

@@ -1,0 +1,61 @@
+age,location,visit_price_pln,condition_class
+50,Miasto średnie,800,C
+49,Przedmieścia premium,850,C
+69,Metropolia,1300,C
+46,Wieś,1240,C
+44,Przedmieścia premium,1120,C
+37,Metropolia,620,D
+39,Metropolia,690,D
+42,Metropolia,1400,D
+55,Wieś,1170,C
+65,Metropolia,920,C
+47,Miasto średnie,510,A
+34,Przedmieścia premium,1100,C
+60,Przedmieścia premium,1330,C
+40,Metropolia,380,A
+50,Miasto średnie,1080,C
+28,Metropolia,1400,D
+46,Metropolia,410,E
+61,Metropolia,1480,D
+54,Miasto średnie,850,C
+53,Przedmieścia premium,1800,C
+56,Przedmieścia premium,340,B
+50,Metropolia,300,E
+22,Miasto średnie,600,D
+42,Metropolia,290,A
+52,Miasto średnie,1630,C
+19,Przedmieścia premium,1650,C
+37,Metropolia,1150,D
+41,Przedmieścia premium,480,A
+47,Przedmieścia premium,1310,C
+55,Metropolia,480,A
+45,Metropolia,950,D
+56,Małe miasteczko,1240,C
+41,Metropolia,300,E
+61,Przedmieścia premium,490,A
+39,Metropolia,370,B
+49,Przedmieścia premium,320,B
+31,Małe miasteczko,330,A
+36,Metropolia,280,B
+34,Przedmieścia premium,1310,C
+52,Metropolia,1050,C
+38,Metropolia,410,A
+50,Metropolia,1200,C
+24,Przedmieścia premium,340,B
+29,Przedmieścia premium,460,A
+33,Przedmieścia premium,300,A
+37,Miasto średnie,1390,C
+37,Metropolia,990,C
+42,Małe miasteczko,300,B
+46,Przedmieścia premium,1080,D
+39,Przedmieścia premium,380,A
+28,Przedmieścia premium,260,B
+41,Metropolia,320,A
+45,Metropolia,310,E
+40,Miasto średnie,1440,C
+47,Małe miasteczko,320,A
+40,Metropolia,720,C
+51,Metropolia,1160,C
+50,Metropolia,360,A
+44,Metropolia,260,B
+61,Miasto średnie,1480,D

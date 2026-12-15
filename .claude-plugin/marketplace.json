@@ -1,0 +1,17 @@
+{
+  "name": "med-market-sim",
+  "owner": {
+    "name": "med-market-sim"
+  },
+  "plugins": [
+    {
+      "name": "med-market-sim",
+      "source": "./",
+      "description": "Medical Market, CFO & Compliance Simulation Engine (v3.0.0) — 2 agenty, 7 skilli, silnik w czystym Pythonie.",
+      "version": "3.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "Symulator rynku medycznego, CFO i compliance (med-market-sim)."
+  }
+}

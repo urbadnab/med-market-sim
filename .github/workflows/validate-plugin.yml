@@ -1,0 +1,40 @@
+name: validate-plugin
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Manifest pluginu jest poprawnym JSON-em
+        run: |
+          python3 -c "import json; m=json.load(open('.claude-plugin/plugin.json')); assert m['version']=='3.0.0'; assert len(m['agents'])==2 and len(m['skills'])==7; print('plugin.json OK')"
+          python3 -c "import json; json.load(open('.claude-plugin/marketplace.json')); print('marketplace.json OK')"
+
+      - name: Generator 250 pacjentów (deterministyczny)
+        run: python3 scripts/generate_250_patients.py
+
+      - name: Walidacja unikalności i spójności bazy
+        run: python3 scripts/validate_uniqueness.py
+
+      - name: Testy jednostkowe
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Testowy eksport Executive Dashboardu HTML
+        run: |
+          python3 scripts/export_dashboard.py --demo --output "$RUNNER_TEMP/ci_dashboard.html"
+          test -s "$RUNNER_TEMP/ci_dashboard.html"
+          test "$(grep -o '<svg' "$RUNNER_TEMP/ci_dashboard.html" | wc -l)" -ge 2
+          ! grep -q '<script src' "$RUNNER_TEMP/ci_dashboard.html"

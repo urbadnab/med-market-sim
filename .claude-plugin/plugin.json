@@ -1,0 +1,31 @@
+{
+  "name": "med-market-sim",
+  "version": "3.0.0",
+  "description": "Medical Market, CFO & Compliance Simulation Engine: 250 unikalnych pacjentów, ekonomia behawioralna, CFO/Capacity, 12-miesięczna kaskada ocen Google Maps, audyt prawny reklam (UoDL, KEL, Meta, AI Act), architektura ofert, kalibracja BYOD, szoki rynkowe i Executive Dashboard HTML.",
+  "author": {
+    "name": "med-market-sim"
+  },
+  "keywords": [
+    "medical",
+    "clinic",
+    "pricing",
+    "behavioral-economics",
+    "simulation",
+    "compliance",
+    "cfo",
+    "poland"
+  ],
+  "agents": [
+    "./agents/market-simulator.md",
+    "./agents/compliance-gatekeeper.md"
+  ],
+  "skills": [
+    "./skills/run-price-simulation",
+    "./skills/simulate-12m-forecast",
+    "./skills/test-offer-architecture",
+    "./skills/calibrate-market",
+    "./skills/audit-promo-compliance",
+    "./skills/competitor-war-game",
+    "./skills/inspect-cohort"
+  ]
+}
